@@ -9,6 +9,7 @@ const fadeUp = {
 };
 
 export default function Portfolio() {
+  
   return (
     <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
 
