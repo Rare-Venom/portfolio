@@ -111,11 +111,12 @@ export default function Portfolio() {
           <div className="p-6 border border-gray-800 rounded-xl hover:bg-gray-900 transition">
             <h3 className="font-semibold mb-2">Hate Speech Detection</h3>
             <p className="text-gray-400 text-sm">NLP model to classify harmful text.</p>
+            
           </div>
 
           <div className="p-6 border border-gray-800 rounded-xl hover:bg-gray-900 transition">
             <h3 className="font-semibold mb-2">Spam Detection</h3>
-            <p className="text-gray-400 text-sm">ML model to detect spam messages.</p>
+            <p className="text-gray-400 text-sm">Machine Learning model to detect spam messages.</p>
           </div>
 
         </div>
